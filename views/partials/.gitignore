@@ -1,0 +1,17 @@
+# Archivos de XAMPP
+uploads/*
+!uploads/.gitkeep
+
+# Base de datos
+*.sql
+database_backup/
+
+# Sistema
+*.log
+.env
+.DS_Store
+Thumbs.db
+
+# Dependencias
+vendor/
+node_modules/
